@@ -1,6 +1,6 @@
 # CSE 180 Final Project: Search the Warehouse
 
-Team: _(names)_
+Team: Sean Grant, Alex Yanez, Diana Munoz
 
 Two C++ nodes. `detector` runs a pretrained person detector on the camera image and
 publishes `vision_msgs/Detection2DArray`. `search` drives through 25 hardcoded waypoints
